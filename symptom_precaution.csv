@@ -1,0 +1,25 @@
+Disease,Precaution1,Precaution2,Precaution3,Precaution4
+Fungal infection,Use anti-fungal cream,Keep area dry,Avoid tight clothes,Maintain hygiene
+Allergy,Avoid allergens,Take antihistamines,Use mask,Clean surroundings
+GERD,Avoid spicy food,Eat small meals,Avoid lying down after eating,Take antacids
+Chronic cholestasis,Take prescribed meds,Regular checkup,Avoid alcohol,Healthy diet
+Drug Reaction,Stop medication,Consult doctor,Drink fluids,Avoid self-medication
+Peptic ulcer disease,Avoid spicy food,Take antacids,Avoid smoking,Avoid stress
+AIDS,Take antiviral drugs,Maintain hygiene,Eat healthy,Avoid infections
+Diabetes,Monitor glucose,Take insulin,Avoid sugary food,Exercise daily
+Gastroenteritis,Drink ORS,Avoid dairy,Rest well,Take medications
+Bronchial Asthma,Use inhaler,Avoid dust,Do breathing exercises,Stay hydrated
+Hypertension,Reduce salt,Exercise daily,Avoid stress,Take BP medicines
+Migraine,Rest in quiet place,Avoid trigger foods,Stay hydrated,Take prescribed medicine
+Cervical spondylosis,Use neck support,Exercise neck,Avoid heavy lifting,Take physiotherapy
+Paralysis (brain hemorrhage),Take physiotherapy,Take meds,Healthy diet,Avoid stress
+Jaundice,Drink clean water,Avoid oily food,Take rest,Take medication
+Malaria,Use mosquito net,Avoid stagnant water,Take antimalarial drugs,Stay hydrated
+Typhoid,Drink boiled water,Avoid street food,Take antibiotics,Rest well
+Hepatitis A,Maintain hygiene,Drink clean water,Avoid outside food,Rest well
+Hepatitis B,Take antiviral,Get proper checkups,Avoid alcohol,Get vaccination
+Hepatitis C,Take antiviral drugs,Healthy diet,Avoid alcohol,Regular checkups
+Dengue,Stay hydrated,Avoid mosquito bites,Take paracetamol,Rest well
+Pneumonia,Take antibiotics,Rest well,Drink warm fluids,Monitor fever
+Arthritis,Exercise regularly,Take pain meds,Maintain weight,Avoid cold
+Covid-19,Isolate yourself,Use mask,Take rest,Monitor oxygen level
